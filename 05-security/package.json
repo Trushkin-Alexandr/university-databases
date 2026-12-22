@@ -1,0 +1,17 @@
+{
+  "name": "lab5",
+  "version": "1.0.0",
+  "description": "Лабораторная работа 5. Веб-сервер на основе лабы 3 и тестирование на безопасность",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "init": "node index.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.23.1",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.8"
+  }
+}
